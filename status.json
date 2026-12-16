@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "checked_at": "2026-12-15T11:28:07.651280Z",
+  "checked_at": "2026-12-16T05:57:37.757774Z",
   "refresh_interval_minutes": 120,
   "discovered_new_signal": false,
   "status": "no_signal",
@@ -17,7 +17,9 @@
     "description": "Partial System Degradation",
     "indicator": "minor"
   },
-  "source_health": "ok",
-  "errors": [],
+  "source_health": "partial",
+  "errors": [
+    "tibo_discovery:HTTPError"
+  ],
   "privacy": "Only public URLs were requested; no account, cookie, token, usage, chat, or device data was accessed."
 }
